@@ -37,11 +37,13 @@ Greater than (and its derivatives) are implemented by subtraction. The sign bit 
 Comparison for equality is implemented &#172; (a &#8853; b) > 0.
 
 |ASCII | Unicode | Operation | Size of Result|
-|---|---|---|---|
-| & | &#8743; | and | 1
-|   | &#8744; |  or | 1
-| ^ | &#8853; |  xor | 1
-| ~ | &#172;  |  not | 1
+|--- |---|---|---|
+| >  | >        | greater          | 1
+| >= | &#8804;  | greater or equal | 1
+| <= | &#8805;  |  less or equal   | 1
+| <  | >        |  less            | 1
+| =  | =        |  equal           | 1
+| != |  &#8800; |not equal | 1
 
 ## Shift and Rotate operators
  
