@@ -20,7 +20,7 @@ If any of the operators is signed the result is also signed.
 | * | Multiplication | <xa + ya>.<xb+yb>
 | + | Addition       | <max(xa, ya)+1>.<max(xb, yb)>
 | - | Subtraction    | <max(xa, ya)+1>.<max(xb, yb)>
-| - | unary negative | <a>.<b> for signed, <a+1>.<b> for unsigned
+| - | unary negative | < a >.< b > for signed, <a+1>.< b > for unsigned
 
 ## Bitwise Operators
 Bitwise operators don't change the size of the variables. If any of the operators is signed the result is also signed.
