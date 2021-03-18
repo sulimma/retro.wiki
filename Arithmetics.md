@@ -34,10 +34,16 @@ Bitwise operators don't change the size of the variables. If any of the operator
 ## Comparison Operators
 Comparison operators return results of type s1. 
 Greater than (and its derivatives) are implemented by subtraction. The sign bit is the result.
-Comparison for identity is implemented a &#8853; b > 0.
+Comparison for equality is implemented &#172; (a &#8853; b) > 0.
 
+|ASCII | Unicode | Operation | Size of Result|
+|---|---|---|---|
+| & | &#8743; | and | 1
+|   | &#8744; |  or | 1
+| ^ | &#8853; |  xor | 1
+| ~ | &#172;  |  not | 1
 
-
+## Shift and Rotate operators
  
 
 
